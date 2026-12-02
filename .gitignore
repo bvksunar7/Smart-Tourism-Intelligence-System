@@ -1,0 +1,7 @@
+.Rproj.user/
+.RData
+.Rhistory
+*.docx
+*.zip
+*.tmp
+.DS_Store
